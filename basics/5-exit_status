@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Demonstrates exit status
+ls /nonexistent
+echo "Exit status: $?"

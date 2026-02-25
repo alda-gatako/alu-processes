@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Traps SIGINT signal
+trap "echo 'Ctrl+C pressed'" SIGINT
+while true; do sleep 1; done

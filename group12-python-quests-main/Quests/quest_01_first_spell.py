@@ -1,0 +1,1 @@
+print("Welcome on board, fellow adventurer!")
